@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cvtdhj0xiqydk"]
 
+[ext_resource type="Script" uid="uid://c6ujf1m42iu8j" path="res://coin.gd" id="1_0t63x"]
 [ext_resource type="Texture2D" uid="uid://bwu38m3526xdx" path="res://asset/sprites/coin.png" id="1_d5gmh"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0t63x"]
@@ -98,6 +99,8 @@ animations = [{
 radius = 5.0990195
 
 [node name="Coin" type="Area2D" unique_id=1510813888]
+collision_mask = 2
+script = ExtResource("1_0t63x")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=903903466]
 sprite_frames = SubResource("SpriteFrames_7smfv")
@@ -105,3 +108,5 @@ autoplay = "default"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1397558309]
 shape = SubResource("CircleShape2D_7smfv")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
