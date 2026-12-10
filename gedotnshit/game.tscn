@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://f72bpd8dwwgy" path="res://platform.tscn" id="4_fc0e3"]
 [ext_resource type="PackedScene" uid="uid://cvtdhj0xiqydk" path="res://coin.tscn" id="5_7jktm"]
 [ext_resource type="PackedScene" uid="uid://dp8vc14m8i551" path="res://killzone.tscn" id="6_ryrav"]
+[ext_resource type="PackedScene" uid="uid://bq5ghbx385c2i" path="res://slime.tscn" id="7_eow3j"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fc0e3"]
 texture = ExtResource("3_feb5d")
@@ -253,3 +254,6 @@ position = Vector2(545, -40)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1568780434]
 position = Vector2(74, 97)
 shape = SubResource("WorldBoundaryShape2D_7smfv")
+
+[node name="Node2D" parent="." unique_id=245523455 instance=ExtResource("7_eow3j")]
+position = Vector2(111, 26)
